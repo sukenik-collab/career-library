@@ -68,7 +68,7 @@ Use these inline, exactly as written:
   detail that need telling, not a bullet.
 - `[proof only]`: eligibility evidence (degree courses, course hours,
   certificates) kept for HR or tender thresholds. Goes on a CV only when
-  the posting asks for it.
+  the posting or the agency asks for that evidence.
 
 A claim taken from a document the user named as approved (see
 `method-setup.md`, Step 1) is confirmed and carries no marker.
@@ -251,8 +251,9 @@ this header.
 - awaiting: final edited text of [CV file] for [role at company] (asked [date])
 ```
 
-Leave out `old` for an addition. An entry is already merged when its
-`new` text is in the target file and its `old` text is not.
+Leave out `old` for an addition, and write `new: ""` for a removal. An
+entry is already merged when its `new` text is in the target file and
+its `old` text is not (for a removal, when the `old` text is gone).
 
 An `awaiting` line is not a change. It marks a closeout step that is
 waiting on the user (usually their final edited CV). The next session asks
