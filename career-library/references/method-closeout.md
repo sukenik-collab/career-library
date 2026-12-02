@@ -27,6 +27,13 @@ Go back through the session and list:
 - **Wording**, from the gap between your last draft and the user's final
   text (Step 2).
 - **Style rules** the user's edits show.
+- **Wording that a new rule breaks.** If this session added or changed a
+  guard or a style rule, check every approved wording in the role files
+  against it. List each line that now breaks it as a removal, naming the
+  rule it breaks. Don't draft a replacement: approved wording is the
+  user's own text, and the next one comes from their edits to a CV
+  (Step 2). Earlier CVs and approved documents are not swept here; they
+  are checked when reused (`method-cv.md`, Step 5).
 
 Do not collect: your own inferences or advice, anything taken from the
 posting, examples the user gave as illustrations, or anything the user
