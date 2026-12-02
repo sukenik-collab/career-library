@@ -98,12 +98,13 @@ formats. Read it before reading or writing any of them.
 
 When a career fact turns up in the platform's memory, an earlier chat,
 or a CV file and isn't in the library, say so and offer to confirm it and
-add it through closeout. Don't use it until then.
+add it through closeout. Don't use it until then, unless it comes from a
+document the user named as approved (rule 11).
 
 When the user asks for an audit, sweep every such source dated after
 `Last consolidated:` in `profile.md` (or all of them, if the line is
-missing or says "never"), confirm and merge what you find, then set the
-date to today.
+missing or says "never"), confirm and merge what you find. Setting the
+date to today is one more closeout entry, approved with the rest.
 
 ## Where things live
 

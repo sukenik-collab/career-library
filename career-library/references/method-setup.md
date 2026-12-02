@@ -84,8 +84,9 @@ Collect the fixed facts in the same pass: name as rendered, contact
 details, languages, education, certifications, patents, service or
 volunteering. Eligibility evidence (transcript courses and hours, course
 certificates) goes under "Eligibility proofs", marked `[proof only]`;
-leave the section empty if the user has none to hand. Then ask what roles they are aiming at and what their
-limits are on location, on-site days, and travel.
+leave the section empty if the user has none to hand. Then ask what
+roles they are aiming at and what their limits are on location, on-site
+days, and travel.
 
 **Gate:** show the timeline and the fixed facts, and wait. The user
 corrects dates, titles, names, and the project list (merge, split, add,
@@ -259,8 +260,10 @@ asks for it.
 ## Resuming
 
 A library set up before `Last consolidated:` and "Eligibility proofs"
-existed is complete, not unfinished. Add the line as "never" and the
-empty section the next time `profile.md` is saved; don't rerun setup.
+existed is complete, not unfinished. Don't rerun setup. Treat the
+missing line as "never". At the next closeout, add the line as "never"
+and the empty section as entries in the change list, like any other
+change.
 
 The files that exist show where setup stopped:
 

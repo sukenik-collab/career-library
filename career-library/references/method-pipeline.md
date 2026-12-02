@@ -34,17 +34,24 @@ Setup picks the mode. Both use the same fields.
    Mon–Fri or Sun–Thu). The default quiet threshold is 10 working days
    with no reply; offer to change it.
 3. **Board mode only:**
-   - Before publishing, look for an existing artifact titled
-     "Job Pipeline" (list the user's artifacts, if a tool can). If one
-     exists, offer to reuse it instead of publishing a new one. Never
-     create a second board, including for a test.
+   - Before publishing, look for existing boards: artifacts whose title
+     starts with "Job Pipeline" (list the user's artifacts, if a tool
+     can). If any exist, stop and ask the user whether to reuse one
+     (name each) or create another. Don't go on until they answer.
+     Never create a board the user didn't ask for, including for a test.
+     - **Reuse:** skip publishing and don't write `config/board`; read
+       it and use its settings in `pipeline.md`. Run the test below.
+     - **Another board,** only when the user asks for one: ask for a
+       short label (for example the search it is for) and title it
+       "Job Pipeline · [label]". Use that title for the artifact and in
+       `config/board`, so the page shows which board it is.
    - Read `assets/pipeline-board.html` from this skill. Publish it as a
-     new private artifact titled "Job Pipeline", declaring the `db`
-     capability with the rule `{path: "", read: "interact", write:
-     "admin"}` and the `user` capability. Publish the file as it is; don't
-     rewrite it.
+     new private artifact titled "Job Pipeline" (or the labelled title
+     above), declaring the `db` capability with the rule `{path: "",
+     read: "interact", write: "admin"}` and the `user` capability.
+     Publish the file as it is; don't rewrite it.
    - Write the settings document `config/board`:
-     `{workdays: [0-6, Sunday = 0], staleWorkdays: 10, title: "Job Pipeline"}`.
+     `{workdays: [0-6, Sunday = 0], staleWorkdays: 10, title: "[board title]"}`.
    - Test: write a document `roles/setup-test`, read it back, then delete
      it. If any step fails, fall back to file mode and say so.
    - Tell the user: the board is private to them; it will hold contacts'
@@ -70,7 +77,7 @@ Setup picks the mode. Both use the same fields.
 ```
 # Pipeline
 Mode: board | file
-Board: [artifact link]          (board mode only)
+Board: [board title] · [artifact link]   (board mode only)
 Working days: [Mon–Fri]
 Quiet after: 10 working days
 Started: [date]
@@ -90,6 +97,9 @@ cv:
 notes:
 flag:
 ```
+
+In board mode, the `Board:` line is what ties this project to its board.
+Read and write only the board named there, even if others exist.
 
 In file mode, write it like any project file: read it fresh, change only
 the blocks involved, write the whole file, read it back.
